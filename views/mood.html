@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mood Checker - FlowGuard</title>
+
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+   
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body class="bg-[#0a0a0a] text-gray-200 font-['Orbitron']">
+    
+    <div class="min-h-screen flex flex-col items-center justify-center px-6">
+        
+        <img src="../assets/images/metricaEmocao.png" class="h-40 mb-8 drop-shadow-[0_0_15px_#a855f7]" alt="Medidor Emocional">
+
+        <h2 class="text-3xl md:text-5xl font-bold neon text-center mb-10">
+            Como você está se sentindo agora?
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-6 max-w-5xl w-full">
+
+            <div class="mood-option group cursor-pointer" data-mood="otimo">
+                <img src="../assets/images/reviewExcelente.png" class="mood-icon transition-all duration-300 group-hover:scale-110 group-hover:drop-shadow-[0_0_25px_#a855f7]" alt="">
+                <p class="text-center mt-3">Extremamente satisfeito</p>
+            </div>
+
+            <div class="mood-option group cursor-pointer" data-mood="bem">
+                <img src="../assets/images/reviewBom.png" class="mood-icon transition-all duration-300 group-hover:scale-110 group-hover:drop-shadow-[0_0_25px_#a855f7]" alt="">
+                <p class="text-center mt-3">Bem</p>
+            </div>
+
+            <div class="mood-option group cursor-pointer" data-mood="mediano">
+                <img src="../assets/images/reviewMediano.png" class="mood-icon transition-all duration-300 group-hover:scale-110 group-hover:drop-shadow-[0_0_25px_#a855f7]" alt="">
+                <p class="text-center mt-3">Mediano</p>
+            </div>
+
+            <div class="mood-option group cursor-pointer" data-mood="mal">
+                <img src="../assets/images/reviewMau.png" class="mood-icon transition-all duration-300 group-hover:scale-110 group-hover:drop-shadow-[0_0_25px_#a855f7]" alt="">
+                <p class="text-center mt-3">Mal</p>
+            </div>
+
+            <div class="mood-option group cursor-pointer" data-mood="pessimo">
+                <img src="../assets/images/reviewPessimo.png" class="mood-icon transition-all duration-300 group-hover:scale-110 group-hover:drop-shadow-[0_0_25px_#a855f7]" alt="">
+                <p class="text-center mt-3">Completamente mal</p>
+            </div>
+
+        </div>
+
+        
+        <p id="relaxMessage" class="hidden mt-10 text-center text-xl text-purple-400 font-semibold opacity-0 transition-all duration-500">
+            Gostaria de jogar um minigame para relaxar antes de voltar ao seu jogo?
+        </p>
+
+       
+        <button id="continueBtn"
+            class="hidden mt-12 px-10 py-4 bg-purple-700 hover:bg-purple-800 transition rounded-xl text-xl font-bold shadow-lg shadow-purple-800/30">
+            Prosseguir →
+        </button>
+
+    </div>
+
+    <script src="../controllers/moodController.js" defer></script>
+
+</body>
+</html>
